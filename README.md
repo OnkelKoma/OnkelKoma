@@ -1,131 +1,161 @@
-<!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:a99bff,100:6fe3ff&text=Koma%20Development&fontColor=060608&fontSize=58&fontAlignY=38&desc=Custom%20FiveM%20scripts%20%C2%B7%20ESX%20%C2%B7%20QBCore%20%C2%B7%20Qbox&descAlignY=58&descSize=18&animation=fadeIn" alt="Koma Development" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:a99bff,100:6fe3ff&text=Koma%20Development&fontColor=060608&fontSize=54&fontAlignY=36&desc=FiveM%20developer%20%C2%B7%20Custom%20scripts%20%C2%B7%20Custom%20UI&descAlignY=58&descSize=17&animation=fadeIn" alt="Koma Development" />
 
-<div align="center">
-
-<a href="https://komadev.dk">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=24&duration=2800&pause=900&color=A99BFF&center=true&vCenter=true&width=640&lines=Hey%2C+I'm+Koma+%F0%9F%91%8B;Danish+FiveM+developer+%F0%9F%87%A9%F0%9F%87%B0;Custom+scripts+%C2%B7+Custom+UI+%C2%B7+Low+resmon;Founder+of+RecentRP+18%2B" alt="Typing intro" />
-</a>
-
-<p>
+<p align="center">
   <a href="https://komadev.dk"><img src="https://img.shields.io/badge/komadev.dk-060608?style=for-the-badge&logo=googlechrome&logoColor=a99bff" alt="Website" /></a>
   <a href="https://discord.gg/HYMkYqgN76"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://komadev.dk"><img src="https://img.shields.io/badge/Open%20for%20requests-3ddc78?style=for-the-badge&logo=checkmarx&logoColor=060608" alt="Open for requests" /></a>
-  <img src="https://komarev.com/ghpvc/?username=OnkelKoma&style=for-the-badge&color=a99bff&label=Profile%20views" alt="Profile views" />
+  <a href="https://discord.gg/HYMkYqgN76"><img src="https://img.shields.io/badge/Commissions-open-3ddc78?style=for-the-badge" alt="Commissions open" /></a>
+  <img src="https://komarev.com/ghpvc/?username=OnkelKoma&style=for-the-badge&color=a99bff&label=Views" alt="Profile views" />
 </p>
-
-<i>I build custom scripts and unique systems for FiveM servers,<br/>with a focus on functionality, design and quality.</i>
-
-</div>
 
 <br/>
 
-<table>
-  <tr>
-    <td align="center" width="25%">⚡<br/><b>Optimized</b><br/><sub>Low resmon, built for performance</sub></td>
-    <td align="center" width="25%">🎨<br/><b>Custom UI</b><br/><sub>A unique NUI design for your server</sub></td>
-    <td align="center" width="25%">🧩<br/><b>Every framework</b><br/><sub>ESX · QBCore · Qbox · Standalone</sub></td>
-    <td align="center" width="25%">💬<br/><b>Support</b><br/><sub>Help directly on Discord</sub></td>
-  </tr>
-</table>
+### 👋 Hey, I'm Koma
+
+I'm a Danish FiveM developer and the person behind **Koma Development**. I build complete systems for roleplay servers: the Lua backend, the NUI frontend and the database, designed to feel realistic and look clean.
+
+- 🛠️ **Full-stack FiveM:** Lua (client/server), vanilla JS/CSS interfaces, MySQL
+- 🎯 **Focus:** realism, polished UI, low resmon and server-side security
+- 🧩 **Every framework:** ESX, QBCore, Qbox and standalone through bridges
+- 🎮 **Founder** of RecentRP 18+
+- 💬 **Open for commissions.** Message me on [Discord](https://discord.gg/HYMkYqgN76).
+
+<br/>
+
+### 🧰 Tools I work with
+
+<p>
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" alt="Lua" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/FiveM-F40552?style=flat-square&logo=fivem&logoColor=white" alt="FiveM" />
+  <img src="https://img.shields.io/badge/ox__lib-1e1e1e?style=flat-square" alt="ox_lib" />
+  <img src="https://img.shields.io/badge/ox__inventory-1e1e1e?style=flat-square" alt="ox_inventory" />
+  <img src="https://img.shields.io/badge/oxmysql-1e1e1e?style=flat-square" alt="oxmysql" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:a99bff,100:6fe3ff" alt="" />
 
-## 📦 Scripts
+## 🎁 Free & open source
+
+Free FiveM scripts under the MIT license. Download them, use them, change them.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Vendingmachine">
-        <img src="https://komadev.dk/assets/img/vending-preview.gif" width="100%" alt="KD Vendingmachine preview" />
-      </a>
-      <h3>🥤 KD Vendingmachine</h3>
-      <img src="https://img.shields.io/badge/FREE-3ddc78?style=flat-square" alt="Free" />
-      <img src="https://img.shields.io/badge/v1.0.0-a99bff?style=flat-square" alt="v1.0.0" />
-      <img src="https://img.shields.io/badge/MIT-6fe3ff?style=flat-square" alt="MIT" />
-      <img src="https://img.shields.io/github/stars/OnkelKoma/KD-Vendingmachine?style=flat-square&color=ffd23f&logo=github" alt="Stars" />
-      <p>Immersive vending machines with a unique interface for every machine. Press the buttons, pay with cash or card, watch your can drop and grab it from the tray.</p>
-      <sub>QBox · QBCore · ESX · Standalone</sub>
-      <p>
-        <a href="https://github.com/OnkelKoma/KD-Vendingmachine"><b>⭐ Star on GitHub</b></a> ·
-        <a href="https://github.com/OnkelKoma/KD-Vendingmachine/archive/refs/heads/main.zip"><b>Download</b></a> ·
-        <a href="https://komadev.dk/vendingmachine/"><b>Docs</b></a>
-      </p>
+      <a href="https://github.com/OnkelKoma/KD-Camera"><img src="https://raw.githubusercontent.com/OnkelKoma/KD-Camera/main/docs/images/photo_en.jpg" width="100%" alt="KD-Camera" /></a>
+      <h3>📸 KD-Camera <sup><img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /></sup></h3>
+      Real photos as inventory items. Shoot with the big news camera or a DSLR, zoom in and fire the flash. Every picture becomes its own item with a thumbnail.
+      <br/><br/>
+      <sub><code>ox_inventory</code> · ESX · QBCore · Qbox</sub>
+      <br/><br/>
+      <a href="https://github.com/OnkelKoma/KD-Camera"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Camera/releases/latest"><b>Download</b></a>
+      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Camera?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://komadev.dk/indkald/">
-        <img src="https://komadev.dk/assets/img/indkald/en-demo.webp" width="100%" alt="KD Indkald preview" />
-      </a>
-      <h3>📣 KD Indkald</h3>
-      <img src="https://img.shields.io/badge/€9.99%20·%2075%20DKK-ffd23f?style=flat-square" alt="Price" />
-      <img src="https://img.shields.io/badge/v1.0.0-a99bff?style=flat-square" alt="v1.0.0" />
-      <img src="https://img.shields.io/badge/MIT-6fe3ff?style=flat-square" alt="MIT" />
-      <p>Summon players to support with one command. A countdown in the corner, an automatic temp-ban if they don't show up, and a staff panel with bans and unban.</p>
-      <sub>ESX · QBCore · Standalone · oxmysql</sub>
-      <p>
-        <a href="https://komadev.dk/indkald/"><b>Buy on komadev.dk</b></a>
-      </p>
+      <a href="https://github.com/OnkelKoma/KD-Binoculars"><img src="https://raw.githubusercontent.com/OnkelKoma/KD-Binoculars/main/docs/images/preview_en.jpg" width="100%" alt="KD-Binoculars" /></a>
+      <h3>🔭 KD-Binoculars <sup><img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /></sup></h3>
+      Realistic binoculars with a double-lens view, smooth zoom, hand sway with hold-breath, a rangefinder, night vision and thermal.
+      <br/><br/>
+      <sub><code>ox_inventory</code> · ESX · QBCore · Qbox · Standalone</sub>
+      <br/><br/>
+      <a href="https://github.com/OnkelKoma/KD-Binoculars"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Binoculars/releases/latest"><b>Download</b></a>
+      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Binoculars?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Loadingscreen">
-        <img src="https://raw.githubusercontent.com/OnkelKoma/KD-Loadingscreen/main/.github/preview.gif" width="100%" alt="KD Loadingscreen preview" />
-      </a>
-      <h3>🎬 KD Loadingscreen</h3>
-      <img src="https://img.shields.io/badge/FREE-3ddc78?style=flat-square" alt="Free" />
-      <img src="https://img.shields.io/badge/v1.0.0-a99bff?style=flat-square" alt="v1.0.0" />
-      <img src="https://img.shields.io/badge/MIT-6fe3ff?style=flat-square" alt="MIT" />
-      <img src="https://img.shields.io/github/stars/OnkelKoma/KD-Loadingscreen?style=flat-square&color=ffd23f&logo=github" alt="Stars" />
-      <p>A cinematic loading screen with Ken Burns slides, 4 transitions, a real progress bar, live status, rotating tips and optional music. One config file.</p>
-      <sub>Standalone · Works on any server</sub>
-      <p>
-        <a href="https://github.com/OnkelKoma/KD-Loadingscreen"><b>⭐ Star on GitHub</b></a> ·
-        <a href="https://github.com/OnkelKoma/KD-Loadingscreen/archive/refs/heads/main.zip"><b>Download</b></a>
-      </p>
+      <a href="https://github.com/OnkelKoma/KD-Teams"><img src="https://raw.githubusercontent.com/OnkelKoma/KD-Teams/main/docs/images/preview.png" width="100%" alt="KD-Teams" /></a>
+      <h3>👥 KD-Teams</h3>
+      A team/party system. Invite players and they answer with Y or N, without opening a menu. Teammates show on the map, and other scripts can run ready checks through the exports.
+      <br/><br/>
+      <sub><code>ox_lib</code> · ESX · QBCore · Qbox · Standalone</sub>
+      <br/><br/>
+      <a href="https://github.com/OnkelKoma/KD-Teams"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Teams/archive/refs/heads/main.zip"><b>Download</b></a>
+      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Teams?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Mapanim">
-        <img src="https://raw.githubusercontent.com/OnkelKoma/KD-Mapanim/main/docs/images/preview.gif" width="100%" alt="KD Mapanim preview" />
-      </a>
-      <h3>🗺️ KD Mapanim</h3>
-      <img src="https://img.shields.io/badge/FREE-3ddc78?style=flat-square" alt="Free" />
-      <img src="https://img.shields.io/badge/v1.0.0-a99bff?style=flat-square" alt="v1.0.0" />
-      <img src="https://img.shields.io/badge/MIT-6fe3ff?style=flat-square" alt="MIT" />
-      <img src="https://img.shields.io/github/stars/OnkelKoma/KD-Mapanim?style=flat-square&color=ffd23f&logo=github" alt="Stars" />
-      <p>Your character pulls out a paper map when you open the pause menu, and everyone around you can see it. Weapons are put away, and each player can turn it off with /mapanim.</p>
+      <a href="https://github.com/OnkelKoma/KD-Vendingmachine"><img src="https://komadev.dk/assets/img/vending-preview.gif" width="100%" alt="KD-Vendingmachine" /></a>
+      <h3>🥤 KD-Vendingmachine</h3>
+      Immersive vending machines with a unique interface for every machine. Press the buttons, pay with cash or card, and grab your can from the tray.
+      <br/><br/>
       <sub>ESX · QBCore · Qbox · Standalone</sub>
-      <p>
-        <a href="https://github.com/OnkelKoma/KD-Mapanim"><b>⭐ Star on GitHub</b></a> ·
-        <a href="https://github.com/OnkelKoma/KD-Mapanim/archive/refs/heads/main.zip"><b>Download</b></a>
-      </p>
+      <br/><br/>
+      <a href="https://github.com/OnkelKoma/KD-Vendingmachine"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Vendingmachine/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://komadev.dk/vendingmachine/"><b>Docs</b></a>
+      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Vendingmachine?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Teams">
-        <img src="https://raw.githubusercontent.com/OnkelKoma/KD-Teams/main/docs/images/preview.png" width="100%" alt="KD Teams preview" />
-      </a>
-      <h3>👥 KD Teams</h3>
-      <img src="https://img.shields.io/badge/FREE-3ddc78?style=flat-square" alt="Free" />
-      <img src="https://img.shields.io/badge/v1.0.0-a99bff?style=flat-square" alt="v1.0.0" />
-      <img src="https://img.shields.io/badge/MIT-6fe3ff?style=flat-square" alt="MIT" />
-      <img src="https://img.shields.io/github/stars/OnkelKoma/KD-Teams?style=flat-square&color=ffd23f&logo=github" alt="Stars" />
-      <p>A team/party system. Invite players and they accept with Y or decline with N without opening a menu. Teammates show on the map and in an on-screen list, and other scripts can run ready checks through the exports.</p>
-      <sub>ESX · QBCore · Qbox · Standalone · ox_lib</sub>
-      <p>
-        <a href="https://github.com/OnkelKoma/KD-Teams"><b>⭐ Star on GitHub</b></a> ·
-        <a href="https://github.com/OnkelKoma/KD-Teams/archive/refs/heads/main.zip"><b>Download</b></a>
-      </p>
+      <a href="https://github.com/OnkelKoma/KD-Loadingscreen"><img src="https://raw.githubusercontent.com/OnkelKoma/KD-Loadingscreen/main/.github/preview.gif" width="100%" alt="KD-Loadingscreen" /></a>
+      <h3>🎬 KD-Loadingscreen</h3>
+      A cinematic loading screen with Ken Burns slides, 4 transitions, a real progress bar, live status, rotating tips and optional music. One config file.
+      <br/><br/>
+      <sub>Standalone · works on any server</sub>
+      <br/><br/>
+      <a href="https://github.com/OnkelKoma/KD-Loadingscreen"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Loadingscreen/archive/refs/heads/main.zip"><b>Download</b></a>
+      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Loadingscreen?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
     </td>
-    <td width="50%" valign="middle" align="center">
-      <a href="https://komadev.dk"><b>More scripts on komadev.dk →</b></a><br/>
-      <sub>Free and paid FiveM scripts</sub>
+    <td width="50%" valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Mapanim"><img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:1b1b2b,100:2a2350&text=%F0%9F%97%BA%EF%B8%8F%20KD-Mapanim&fontColor=a99bff&fontSize=40&fontAlignY=44&desc=A%20paper%20map%20on%20the%20pause%20menu&descAlignY=64&descSize=16" width="100%" alt="KD-Mapanim" /></a>
+      <h3>🗺️ KD-Mapanim</h3>
+      Your character pulls out a paper map when you open the pause menu, and everyone around you can see it. Weapons are put away, and players can turn it off with <code>/mapanim</code>.
+      <br/><br/>
+      <sub>ESX · QBCore · Qbox · Standalone</sub>
+      <br/><br/>
+      <a href="https://github.com/OnkelKoma/KD-Mapanim"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Mapanim/archive/refs/heads/main.zip"><b>Download</b></a>
+      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Mapanim?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
     </td>
   </tr>
 </table>
 
 > [!TIP]
-> Using one of my free scripts? A ⭐ on the repo is much appreciated. It helps other people find them.
+> Using one of my free scripts? A ⭐ on the repo helps other people find it.
 
-## 👀 In development
+## 💎 Premium
+
+<table>
+  <tr>
+    <td width="42%" valign="top">
+      <a href="https://komadev.dk/indkald/"><img src="https://komadev.dk/assets/img/indkald/en-demo.webp" width="100%" alt="KD Indkald" /></a>
+    </td>
+    <td width="58%" valign="top">
+      <h3>📣 KD Indkald</h3>
+      Summon players to support with one command. A countdown shows in the corner, an automatic temp-ban kicks in if they don't show up, and staff get a panel with bans and unbans.
+      <br/><br/>
+      <sub>ESX · QBCore · Standalone · <code>oxmysql</code></sub>
+      <br/><br/>
+      <a href="https://komadev.dk/indkald/"><b>Get it on komadev.dk →</b></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://komadev.dk"><b>See all scripts on komadev.dk →</b></a></p>
+
+## ✅ What every KD script comes with
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>⚡ Low resmon</b><br/><sub>Threads only run while something is happening. Heavy work stays off the main loop.</sub></td>
+    <td width="33%" valign="top"><b>🧩 Framework bridges</b><br/><sub>ESX, QBCore, Qbox and standalone, detected automatically.</sub></td>
+    <td width="33%" valign="top"><b>🔒 Server-side checks</b><br/><sub>Validation, rate limits and no trust in the client.</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><b>🎨 Custom NUI</b><br/><sub>Hand-made interfaces in vanilla JS/CSS. No heavy frameworks and no build step.</sub></td>
+    <td width="33%" valign="top"><b>🌍 Locales</b><br/><sub>English and Danish out of the box, easy to translate.</sub></td>
+    <td width="33%" valign="top"><b>📖 Clear docs</b><br/><sub>One config file, a full README and exports for developers.</sub></td>
+  </tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+**Need a custom script for your server?**<br/>
+<a href="https://discord.gg/HYMkYqgN76">Join the Discord</a> · <a href="https://komadev.dk">komadev.dk</a>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:a99bff,100:6fe3ff" alt="" />
