@@ -1,4 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:a99bff,100:6fe3ff&text=Koma%20Development&fontColor=060608&fontSize=54&fontAlignY=36&desc=FiveM%20developer%20%C2%B7%20Custom%20scripts%20%C2%B7%20Custom%20UI&descAlignY=58&descSize=17&animation=fadeIn" alt="Koma Development" />
+<p align="center">
+  <img src="assets/header.png" width="100%" alt="Koma Development · FiveM developer · Custom scripts · Custom UI" />
+</p>
 
 <p align="center">
   <a href="https://komadev.dk"><img src="https://img.shields.io/badge/komadev.dk-060608?style=for-the-badge&logo=googlechrome&logoColor=a99bff" alt="Website" /></a>
