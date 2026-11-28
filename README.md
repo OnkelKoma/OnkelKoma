@@ -111,6 +111,25 @@ Free FiveM scripts under the MIT license. Download them, use them, change them.
       &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Mapanim?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Tortur"><img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:2b1b1f,100:50232f&text=%F0%9F%AA%91%20KD-Tortur&fontColor=ff9bb0&fontSize=40&fontAlignY=44&desc=The%20%22By%20the%20Book%22%20torture%20chair&descAlignY=64&descSize=16" width="100%" alt="KD-Tortur" /></a>
+      <h3>🪑 KD-Tortur <sup><img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /></sup></h3>
+      The torture chair from the GTA V mission "By the Book". A trolley with the mission's tools, the real scene animations and cameras, pulse and flatline with adrenaline, plus admin tools and a test mode.
+      <br/><br/>
+      <sub><code>ox_lib</code> · <code>ox_target</code> · ESX · QBCore · Qbox</sub>
+      <br/><br/>
+      <a href="https://github.com/OnkelKoma/KD-Tortur"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Tortur/archive/refs/tags/v3.2.0.zip"><b>Download</b></a>
+      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Tortur?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://komadev.dk"><img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:1b1b2b,100:23324a&text=More%20on%20the%20way&fontColor=6fe3ff&fontSize=36&fontAlignY=44&desc=New%20free%20scripts%20land%20here%20first&descAlignY=64&descSize=16" width="100%" alt="More on the way" /></a>
+      <h3>🚀 More on the way</h3>
+      New free scripts are released here first. Watch this profile or join the Discord to hear when the next one drops.
+      <br/><br/>
+      <a href="https://discord.gg/HYMkYqgN76"><b>Discord</b></a> · <a href="https://komadev.dk"><b>komadev.dk</b></a>
+    </td>
+  </tr>
 </table>
 
 > [!TIP]
