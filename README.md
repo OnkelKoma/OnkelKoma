@@ -123,11 +123,14 @@ Free FiveM scripts under the MIT license. Download them, use them, change them.
       &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Tortur?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://komadev.dk"><img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:1b1b2b,100:23324a&text=More%20on%20the%20way&fontColor=6fe3ff&fontSize=36&fontAlignY=44&desc=New%20free%20scripts%20land%20here%20first&descAlignY=64&descSize=16" width="100%" alt="More on the way" /></a>
-      <h3>🚀 More on the way</h3>
-      New free scripts are released here first. Watch this profile or join the Discord to hear when the next one drops.
+      <a href="https://github.com/OnkelKoma/KD-Weather"><img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:13233a,100:1f4f6b&text=%F0%9F%8C%A6%EF%B8%8F%20KD-Weather&fontColor=6fe3ff&fontSize=40&fontAlignY=44&desc=Its%20own%20weather%20in%20Los%20Santos%2C%20Sandy%20and%20Paleto&descAlignY=64&descSize=16" width="100%" alt="KD-Weather" /></a>
+      <h3>🌦️ KD-Weather <sup><img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /></sup></h3>
+      Synced time and weather with different weather in Los Santos, Sandy Shores and Paleto Bay. Lock each region, freeze the time, turn on a blackout, and let a realistic cycle do the rest.
       <br/><br/>
-      <a href="https://discord.gg/HYMkYqgN76"><b>Discord</b></a> · <a href="https://komadev.dk"><b>komadev.dk</b></a>
+      <sub><code>ox_lib</code> · ESX · QBCore · Qbox · Standalone</sub>
+      <br/><br/>
+      <a href="https://github.com/OnkelKoma/KD-Weather"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Weather/archive/refs/tags/v1.0.0.zip"><b>Download</b></a>
+      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Weather?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
     </td>
   </tr>
 </table>
