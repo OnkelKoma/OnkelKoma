@@ -133,6 +133,25 @@ Free FiveM scripts under the MIT license. Download them, use them, change them.
       &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Weather?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Motor"><img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:1c1c24,100:3a2f12&text=%F0%9F%94%91%20KD-Motor&fontColor=ffd23f&fontSize=40&fontAlignY=44&desc=Hold%20H%20to%20leave%20the%20engine%20running&descAlignY=64&descSize=16" width="100%" alt="KD-Motor" /></a>
+      <h3>🔑 KD-Motor <sup><img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /></sup></h3>
+      Hold H while you get out and the engine keeps running. Tap F and it turns off like normal. The wheels stay turned the way you parked, so the car sits nicely against the curb.
+      <br/><br/>
+      <sub>Standalone · ESX · QBCore · Qbox · No dependencies</sub>
+      <br/><br/>
+      <a href="https://github.com/OnkelKoma/KD-Motor"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Motor/archive/refs/heads/main.zip"><b>Download</b></a>
+      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Motor?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:7d6bff,100:23b5e6&text=More%20on%20the%20way&fontColor=ffffff&fontSize=40&fontAlignY=44&desc=Join%20the%20Discord%20to%20see%20what%27s%20next&descAlignY=64&descSize=16" width="100%" alt="More on the way" />
+      <h3>🚧 More on the way</h3>
+      New free scripts are in the works. Join the Discord to see what's coming next and to help pick it.
+      <br/><br/>
+      <a href="https://discord.gg/komadev"><b>discord.gg/komadev</b></a>
+    </td>
+  </tr>
 </table>
 
 > [!TIP]
