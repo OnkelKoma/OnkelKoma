@@ -1,0 +1,101 @@
+{
+  "_help": "The free scripts on the profile. Add a new script here (newest first inside its group) and the daily workflow rebuilds the README. 'new' shows a NEW badge.",
+  "groups": [
+    {
+      "title": "Roleplay & gameplay",
+      "scripts": [
+        {
+          "repo": "KD-Carry",
+          "name": "KD Carry",
+          "image": "https://komadev.dk/assets/img/carry/teaser.webp",
+          "text": "Carry players over your shoulder, piggyback a friend, take a hostage at gunpoint and crawl with Z. Synced for everyone, 0.00 ms idle.",
+          "tags": ["Standalone", "ESX", "QBCore", "Qbox"],
+          "new": true
+        },
+        {
+          "repo": "KD-Camera",
+          "name": "KD Camera",
+          "image": "https://komadev.dk/assets/img/camera/teaser.webp",
+          "text": "Real photos as inventory items. A news camera and a DSLR with zoom and flash, and every photo becomes its own item with a thumbnail.",
+          "tags": ["ox_inventory", "ESX", "QBCore", "Qbox"]
+        },
+        {
+          "repo": "KD-Binoculars",
+          "name": "KD Binoculars",
+          "image": "https://komadev.dk/assets/img/binoculars/teaser.webp",
+          "text": "Realistic binoculars with smooth zoom, a rangefinder, night vision and thermal. Hold your breath to steady the view.",
+          "tags": ["Standalone", "ESX", "QBCore", "Qbox"]
+        },
+        {
+          "repo": "KD-Tortur",
+          "name": "KD Tortur",
+          "image": "https://komadev.dk/assets/img/tortur/teaser.webp",
+          "text": "The torture chair from the GTA V mission \"By the Book\", with the trolley, the mission's animations and cameras, pulse and flatline.",
+          "tags": ["ox_lib", "ox_target", "ESX", "QBCore", "Qbox"]
+        },
+        {
+          "repo": "KD-Teams",
+          "name": "KD Teams",
+          "image": "https://komadev.dk/assets/img/teams/panel.webp",
+          "text": "A lightweight team system. Invite with Y/N, teammates on the map, ready checks and exports other scripts can build on.",
+          "tags": ["ox_lib", "Standalone", "ESX", "QBCore", "Qbox"]
+        },
+        {
+          "repo": "KD-Vendingmachine",
+          "name": "KD Vendingmachine",
+          "image": "https://komadev.dk/assets/img/vending-preview.gif",
+          "text": "Vending machines with their own interface. Press the buttons, pay with cash or card and grab the can from the tray.",
+          "tags": ["Standalone", "ESX", "QBCore", "Qbox"],
+          "docs": "https://komadev.dk/vendingmachine/"
+        },
+        {
+          "repo": "KD-Mapanim",
+          "name": "KD Mapanim",
+          "image": "https://capsule-render.vercel.app/api?type=rect&height=200&color=0:1b1b2b,100:2a2350&text=KD%20Mapanim&fontColor=a99bff&fontSize=44&fontAlignY=55",
+          "text": "Your character holds a paper map while the pause menu is open, and everyone nearby can see it.",
+          "tags": ["Standalone", "ESX", "QBCore", "Qbox"]
+        }
+      ]
+    },
+    {
+      "title": "World & vehicles",
+      "scripts": [
+        {
+          "repo": "KD-Motor",
+          "name": "KD Motor",
+          "image": "https://komadev.dk/assets/img/motor/teaser.webp",
+          "text": "Hold H as you get out and the engine keeps running. The wheels stay turned, so the car sits nicely against the curb.",
+          "tags": ["Standalone", "No dependencies"],
+          "new": true
+        },
+        {
+          "repo": "KD-Weather",
+          "name": "KD Weather",
+          "image": "https://komadev.dk/assets/img/weather/teaser.webp",
+          "text": "Synced time and weather, with separate weather in Los Santos, Sandy Shores and Paleto Bay. Region locks, blackout and a staff menu.",
+          "tags": ["ox_lib", "Standalone", "ESX", "QBCore", "Qbox"]
+        }
+      ]
+    },
+    {
+      "title": "Server & developer tools",
+      "scripts": [
+        {
+          "repo": "KD-Devtools",
+          "name": "KD DevTools",
+          "image": "https://komadev.dk/assets/img/devtools/teaser.webp",
+          "text": "A toolbox for building scripts: freecam, entity inspector, prop placer, zone builder, handling editor and a Lua console. Copy everything out as code.",
+          "tags": ["Standalone", "ESX", "QBCore", "Qbox"],
+          "new": true
+        },
+        {
+          "repo": "KD-Loadingscreen",
+          "name": "KD Loadingscreen",
+          "image": "https://komadev.dk/assets/img/loadingscreen-preview-anim.webp",
+          "text": "A cinematic loading screen with four transitions, a progress bar that follows the real loading, tips and music. One config file.",
+          "tags": ["Standalone"]
+        }
+      ]
+    }
+  ]
+}

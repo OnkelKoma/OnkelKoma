@@ -44,115 +44,140 @@ I'm a Danish FiveM developer and the person behind **Koma Development**. I build
 
 Free FiveM scripts under the MIT license. Download them, use them, change them.
 
+<!-- SCRIPTS:START -->
+<p>
+  <img src="https://img.shields.io/badge/free%20scripts-11-a99bff?style=flat-square&labelColor=1b1b24" alt="free scripts: 11" />
+  <img src="https://img.shields.io/badge/stars-15-ffd23f?style=flat-square&labelColor=1b1b24" alt="stars: 15" />
+  <img src="https://img.shields.io/badge/license-MIT-8b8b99?style=flat-square&labelColor=1b1b24" alt="license: MIT" />
+</p>
+
+### Roleplay &amp; gameplay
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Camera"><img src="https://raw.githubusercontent.com/OnkelKoma/KD-Camera/main/docs/images/photo_en.jpg" width="100%" alt="KD-Camera" /></a>
-      <h3>📸 KD-Camera <sup><img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /></sup></h3>
-      Real photos as inventory items. Shoot with the big news camera or a DSLR, zoom in and fire the flash. Every picture becomes its own item with a thumbnail.
-      <br/><br/>
-      <sub><code>ox_inventory</code> · ESX · QBCore · Qbox</sub>
-      <br/><br/>
-      <a href="https://github.com/OnkelKoma/KD-Camera"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Camera/releases/latest"><b>Download</b></a>
-      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Camera?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Carry"><img src="https://komadev.dk/assets/img/carry/teaser.webp" width="170" alt="KD Carry" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Carry"><b>KD Carry</b></a> <img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /><br/>
+      Carry players over your shoulder, piggyback a friend, take a hostage at gunpoint and crawl with Z. Synced for everyone, 0.00 ms idle.<br/>
+      <sub><code>Standalone</code> <code>ESX</code> <code>QBCore</code> <code>Qbox</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Carry/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Carry">Source</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Binoculars"><img src="https://raw.githubusercontent.com/OnkelKoma/KD-Binoculars/main/docs/images/preview_en.jpg" width="100%" alt="KD-Binoculars" /></a>
-      <h3>🔭 KD-Binoculars <sup><img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /></sup></h3>
-      Realistic binoculars with a double-lens view, smooth zoom, hand sway with hold-breath, a rangefinder, night vision and thermal.
-      <br/><br/>
-      <sub><code>ox_inventory</code> · ESX · QBCore · Qbox · Standalone</sub>
-      <br/><br/>
-      <a href="https://github.com/OnkelKoma/KD-Binoculars"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Binoculars/releases/latest"><b>Download</b></a>
-      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Binoculars?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
-    </td>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>0</b> stars</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Teams"><img src="https://raw.githubusercontent.com/OnkelKoma/KD-Teams/main/docs/images/preview.png" width="100%" alt="KD-Teams" /></a>
-      <h3>👥 KD-Teams</h3>
-      A team/party system. Invite players and they answer with Y or N, without opening a menu. Teammates show on the map, and other scripts can run ready checks through the exports.
-      <br/><br/>
-      <sub><code>ox_lib</code> · ESX · QBCore · Qbox · Standalone</sub>
-      <br/><br/>
-      <a href="https://github.com/OnkelKoma/KD-Teams"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Teams/archive/refs/heads/main.zip"><b>Download</b></a>
-      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Teams?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Camera"><img src="https://komadev.dk/assets/img/camera/teaser.webp" width="170" alt="KD Camera" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Camera"><b>KD Camera</b></a><br/>
+      Real photos as inventory items. A news camera and a DSLR with zoom and flash, and every photo becomes its own item with a thumbnail.<br/>
+      <sub><code>ox_inventory</code> <code>ESX</code> <code>QBCore</code> <code>Qbox</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Camera/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Camera">Source</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Vendingmachine"><img src="https://komadev.dk/assets/img/vending-preview.gif" width="100%" alt="KD-Vendingmachine" /></a>
-      <h3>🥤 KD-Vendingmachine</h3>
-      Immersive vending machines with a unique interface for every machine. Press the buttons, pay with cash or card, and grab your can from the tray.
-      <br/><br/>
-      <sub>ESX · QBCore · Qbox · Standalone</sub>
-      <br/><br/>
-      <a href="https://github.com/OnkelKoma/KD-Vendingmachine"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Vendingmachine/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://komadev.dk/vendingmachine/"><b>Docs</b></a>
-      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Vendingmachine?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
-    </td>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>1</b> star</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Loadingscreen"><img src="https://raw.githubusercontent.com/OnkelKoma/KD-Loadingscreen/main/.github/preview.gif" width="100%" alt="KD-Loadingscreen" /></a>
-      <h3>🎬 KD-Loadingscreen</h3>
-      A cinematic loading screen with Ken Burns slides, 4 transitions, a real progress bar, live status, rotating tips and optional music. One config file.
-      <br/><br/>
-      <sub>Standalone · works on any server</sub>
-      <br/><br/>
-      <a href="https://github.com/OnkelKoma/KD-Loadingscreen"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Loadingscreen/archive/refs/heads/main.zip"><b>Download</b></a>
-      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Loadingscreen?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Binoculars"><img src="https://komadev.dk/assets/img/binoculars/teaser.webp" width="170" alt="KD Binoculars" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Binoculars"><b>KD Binoculars</b></a><br/>
+      Realistic binoculars with smooth zoom, a rangefinder, night vision and thermal. Hold your breath to steady the view.<br/>
+      <sub><code>Standalone</code> <code>ESX</code> <code>QBCore</code> <code>Qbox</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Binoculars/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Binoculars">Source</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Mapanim"><img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:1b1b2b,100:2a2350&text=%F0%9F%97%BA%EF%B8%8F%20KD-Mapanim&fontColor=a99bff&fontSize=40&fontAlignY=44&desc=A%20paper%20map%20on%20the%20pause%20menu&descAlignY=64&descSize=16" width="100%" alt="KD-Mapanim" /></a>
-      <h3>🗺️ KD-Mapanim</h3>
-      Your character pulls out a paper map when you open the pause menu, and everyone around you can see it. Weapons are put away, and players can turn it off with <code>/mapanim</code>.
-      <br/><br/>
-      <sub>ESX · QBCore · Qbox · Standalone</sub>
-      <br/><br/>
-      <a href="https://github.com/OnkelKoma/KD-Mapanim"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Mapanim/archive/refs/heads/main.zip"><b>Download</b></a>
-      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Mapanim?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
-    </td>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>1</b> star</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Tortur"><img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:2b1b1f,100:50232f&text=%F0%9F%AA%91%20KD-Tortur&fontColor=ff9bb0&fontSize=40&fontAlignY=44&desc=The%20%22By%20the%20Book%22%20torture%20chair&descAlignY=64&descSize=16" width="100%" alt="KD-Tortur" /></a>
-      <h3>🪑 KD-Tortur <sup><img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /></sup></h3>
-      The torture chair from the GTA V mission "By the Book". A trolley with the mission's tools, the real scene animations and cameras, pulse and flatline with adrenaline, plus admin tools and a test mode.
-      <br/><br/>
-      <sub><code>ox_lib</code> · <code>ox_target</code> · ESX · QBCore · Qbox</sub>
-      <br/><br/>
-      <a href="https://github.com/OnkelKoma/KD-Tortur"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Tortur/archive/refs/tags/v3.2.0.zip"><b>Download</b></a>
-      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Tortur?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Tortur"><img src="https://komadev.dk/assets/img/tortur/teaser.webp" width="170" alt="KD Tortur" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Tortur"><b>KD Tortur</b></a><br/>
+      The torture chair from the GTA V mission &quot;By the Book&quot;, with the trolley, the mission&#x27;s animations and cameras, pulse and flatline.<br/>
+      <sub><code>ox_lib</code> <code>ox_target</code> <code>ESX</code> <code>QBCore</code> <code>Qbox</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Tortur/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Tortur">Source</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Weather"><img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:13233a,100:1f4f6b&text=%F0%9F%8C%A6%EF%B8%8F%20KD-Weather&fontColor=6fe3ff&fontSize=40&fontAlignY=44&desc=Its%20own%20weather%20in%20Los%20Santos%2C%20Sandy%20and%20Paleto&descAlignY=64&descSize=16" width="100%" alt="KD-Weather" /></a>
-      <h3>🌦️ KD-Weather <sup><img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /></sup></h3>
-      Synced time and weather with different weather in Los Santos, Sandy Shores and Paleto Bay. Lock each region, freeze the time, turn on a blackout, and let a realistic cycle do the rest.
-      <br/><br/>
-      <sub><code>ox_lib</code> · ESX · QBCore · Qbox · Standalone</sub>
-      <br/><br/>
-      <a href="https://github.com/OnkelKoma/KD-Weather"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Weather/archive/refs/tags/v1.0.0.zip"><b>Download</b></a>
-      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Weather?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
-    </td>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>1</b> star</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/OnkelKoma/KD-Motor"><img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:1c1c24,100:3a2f12&text=%F0%9F%94%91%20KD-Motor&fontColor=ffd23f&fontSize=40&fontAlignY=44&desc=Hold%20H%20to%20leave%20the%20engine%20running&descAlignY=64&descSize=16" width="100%" alt="KD-Motor" /></a>
-      <h3>🔑 KD-Motor <sup><img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /></sup></h3>
-      Hold H while you get out and the engine keeps running. Tap F and it turns off like normal. The wheels stay turned the way you parked, so the car sits nicely against the curb.
-      <br/><br/>
-      <sub>Standalone · ESX · QBCore · Qbox · No dependencies</sub>
-      <br/><br/>
-      <a href="https://github.com/OnkelKoma/KD-Motor"><b>Repository</b></a> · <a href="https://github.com/OnkelKoma/KD-Motor/archive/refs/heads/main.zip"><b>Download</b></a>
-      &nbsp;<img src="https://img.shields.io/github/stars/OnkelKoma/KD-Motor?style=flat-square&color=ffd23f&label=%E2%98%85" alt="Stars" />
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Teams"><img src="https://komadev.dk/assets/img/teams/panel.webp" width="170" alt="KD Teams" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Teams"><b>KD Teams</b></a><br/>
+      A lightweight team system. Invite with Y/N, teammates on the map, ready checks and exports other scripts can build on.<br/>
+      <sub><code>ox_lib</code> <code>Standalone</code> <code>ESX</code> <code>QBCore</code> <code>Qbox</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Teams/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Teams">Source</a>
     </td>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:7d6bff,100:23b5e6&text=More%20on%20the%20way&fontColor=ffffff&fontSize=40&fontAlignY=44&desc=Join%20the%20Discord%20to%20see%20what%27s%20next&descAlignY=64&descSize=16" width="100%" alt="More on the way" />
-      <h3>🚧 More on the way</h3>
-      New free scripts are in the works. Join the Discord to see what's coming next and to help pick it.
-      <br/><br/>
-      <a href="https://discord.gg/komadev"><b>discord.gg/komadev</b></a>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>1</b> star</sub></td>
+  </tr>
+  <tr>
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Vendingmachine"><img src="https://komadev.dk/assets/img/vending-preview.gif" width="170" alt="KD Vendingmachine" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Vendingmachine"><b>KD Vendingmachine</b></a><br/>
+      Vending machines with their own interface. Press the buttons, pay with cash or card and grab the can from the tray.<br/>
+      <sub><code>Standalone</code> <code>ESX</code> <code>QBCore</code> <code>Qbox</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Vendingmachine/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Vendingmachine">Source</a> · <a href="https://komadev.dk/vendingmachine/">Docs</a>
     </td>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>4</b> stars</sub></td>
+  </tr>
+  <tr>
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Mapanim"><img src="https://capsule-render.vercel.app/api?type=rect&amp;height=200&amp;color=0:1b1b2b,100:2a2350&amp;text=KD%20Mapanim&amp;fontColor=a99bff&amp;fontSize=44&amp;fontAlignY=55" width="170" alt="KD Mapanim" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Mapanim"><b>KD Mapanim</b></a><br/>
+      Your character holds a paper map while the pause menu is open, and everyone nearby can see it.<br/>
+      <sub><code>Standalone</code> <code>ESX</code> <code>QBCore</code> <code>Qbox</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Mapanim/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Mapanim">Source</a>
+    </td>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>2</b> stars</sub></td>
   </tr>
 </table>
+
+### World &amp; vehicles
+
+<table>
+  <tr>
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Motor"><img src="https://komadev.dk/assets/img/motor/teaser.webp" width="170" alt="KD Motor" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Motor"><b>KD Motor</b></a> <img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /><br/>
+      Hold H as you get out and the engine keeps running. The wheels stay turned, so the car sits nicely against the curb.<br/>
+      <sub><code>Standalone</code> <code>No dependencies</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Motor/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Motor">Source</a>
+    </td>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>1</b> star</sub></td>
+  </tr>
+  <tr>
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Weather"><img src="https://komadev.dk/assets/img/weather/teaser.webp" width="170" alt="KD Weather" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Weather"><b>KD Weather</b></a><br/>
+      Synced time and weather, with separate weather in Los Santos, Sandy Shores and Paleto Bay. Region locks, blackout and a staff menu.<br/>
+      <sub><code>ox_lib</code> <code>Standalone</code> <code>ESX</code> <code>QBCore</code> <code>Qbox</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Weather/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Weather">Source</a>
+    </td>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>1</b> star</sub></td>
+  </tr>
+</table>
+
+### Server &amp; developer tools
+
+<table>
+  <tr>
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Devtools"><img src="https://komadev.dk/assets/img/devtools/teaser.webp" width="170" alt="KD DevTools" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Devtools"><b>KD DevTools</b></a> <img src="https://img.shields.io/badge/NEW-ff4a6e?style=flat-square" alt="New" /><br/>
+      A toolbox for building scripts: freecam, entity inspector, prop placer, zone builder, handling editor and a Lua console. Copy everything out as code.<br/>
+      <sub><code>Standalone</code> <code>ESX</code> <code>QBCore</code> <code>Qbox</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Devtools/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Devtools">Source</a>
+    </td>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>2</b> stars</sub></td>
+  </tr>
+  <tr>
+    <td width="170" valign="top"><a href="https://github.com/OnkelKoma/KD-Loadingscreen"><img src="https://komadev.dk/assets/img/loadingscreen-preview-anim.webp" width="170" alt="KD Loadingscreen" /></a></td>
+    <td valign="top">
+      <a href="https://github.com/OnkelKoma/KD-Loadingscreen"><b>KD Loadingscreen</b></a><br/>
+      A cinematic loading screen with four transitions, a progress bar that follows the real loading, tips and music. One config file.<br/>
+      <sub><code>Standalone</code></sub><br/>
+      <a href="https://github.com/OnkelKoma/KD-Loadingscreen/archive/refs/heads/main.zip"><b>Download</b></a> · <a href="https://github.com/OnkelKoma/KD-Loadingscreen">Source</a>
+    </td>
+    <td width="120" valign="top" nowrap><sub>📥 <b>–</b> clones<br/>⭐ <b>1</b> star</sub></td>
+  </tr>
+</table>
+
+<sub>Clones and downloads update once a day. Clones are counted since tracking started.</sub>
+<!-- SCRIPTS:END -->
 
 > [!TIP]
 > Using one of my free scripts? A ⭐ on the repo helps other people find it.

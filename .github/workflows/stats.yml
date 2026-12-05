@@ -1,0 +1,46 @@
+name: Script stats
+
+# Rebuilds the free scripts section of README.md with fresh clones, downloads and stars.
+on:
+  schedule:
+    - cron: "17 4 * * *"   # every day at 04:17 UTC
+  workflow_dispatch:        # Actions tab → Script stats → Run workflow
+  push:
+    paths:
+      - scripts.json
+      - scripts/build_readme.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: script-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: python scripts/build_readme.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md stats/traffic.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Update script stats"
+            git push
+          fi

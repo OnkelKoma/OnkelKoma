@@ -1,0 +1,46 @@
+{
+ "KD-Binoculars": {
+  "clones": {},
+  "views": {}
+ },
+ "KD-Camera": {
+  "clones": {},
+  "views": {}
+ },
+ "KD-Carry": {
+  "clones": {},
+  "views": {}
+ },
+ "KD-Devtools": {
+  "clones": {},
+  "views": {}
+ },
+ "KD-Loadingscreen": {
+  "clones": {},
+  "views": {}
+ },
+ "KD-Mapanim": {
+  "clones": {},
+  "views": {}
+ },
+ "KD-Motor": {
+  "clones": {},
+  "views": {}
+ },
+ "KD-Teams": {
+  "clones": {},
+  "views": {}
+ },
+ "KD-Tortur": {
+  "clones": {},
+  "views": {}
+ },
+ "KD-Vendingmachine": {
+  "clones": {},
+  "views": {}
+ },
+ "KD-Weather": {
+  "clones": {},
+  "views": {}
+ }
+}
